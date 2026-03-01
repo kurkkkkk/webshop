@@ -11,6 +11,7 @@
     <header>
         <h1>MadeToWear</h1>
         <nav>
+            <a href="#home">home</a>
             <a href="#shop">Shop</a>
             <a href="#over">about us</a>
             <a href="#contact">Contact</a>
@@ -33,23 +34,32 @@
             <img id="preview" src="fotos/homepage.png" alt="T-shirt voorbeeld">
         </article>
     </section>
-    <script>
-        const images = [
-        "fotos/homepage.png",
-        "fotos/homepage1.png",
-        "fotos/homepage2.png"
-        ];
+<script>
+    const images = [
+    "fotos/homepage.png",
+    "fotos/homepage1.png",
+    "fotos/homepage2.png"
+    ];
 
-        let index = 0;
-        const img = document.getElementById("preview");
+    let index = 0;
+    const img = document.getElementById("preview");
 
-        setInterval(() => {
+    setInterval(() => {
+
+        img.style.opacity = 0;
+
+        setTimeout(() => {
             index++;
             if(index >= images.length){
                 index = 0;
             }
+
             img.src = images[index];
-        }, 8000);
+            img.style.opacity = 1;
+
+        }, 800);
+
+    }, 6500);
 </script>
 </body>
 </html>

@@ -30,8 +30,26 @@
             <h1>____________</h1>
         </article>
         <article>
-            <img src="fotos/homepage.png" alt="T-shirt voorbeeld">
+            <img id="preview" src="fotos/homepage.png" alt="T-shirt voorbeeld">
         </article>
     </section>
+    <script>
+        const images = [
+        "fotos/homepage.png",
+        "fotos/homepage1.png",
+        "fotos/homepage2.png"
+        ];
+
+        let index = 0;
+        const img = document.getElementById("preview");
+
+        setInterval(() => {
+            index++;
+            if(index >= images.length){
+                index = 0;
+            }
+            img.src = images[index];
+        }, 8000);
+</script>
 </body>
 </html>

@@ -77,8 +77,10 @@ footer{
 }
 #productbeschrijving{
     text-align: left;
+    
 }
 #productprijs{
     text-align: left;
     line-height: 4px;
+    font-family: light;
 }

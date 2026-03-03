@@ -44,3 +44,40 @@ header nav a {
     width: 400px; 
     transition: opacity 0.3s ease-in;
 }
+#shoppr{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+#placeholder {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+.product{
+    margin: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+#shop{
+    text-align: center;
+    font-size: 50px;
+    text-decoration-line: underline;
+}
+footer{
+    background-color: #000000;
+    color: #f1eeec;
+    height: 72px;
+    padding: 32px;
+    align-items: center;
+    justify-content: space-between;
+}
+#productbeschrijving{
+    text-align: left;
+}
+#productprijs{
+    text-align: left;
+    line-height: 4px;
+}

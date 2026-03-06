@@ -48,19 +48,21 @@ header nav a {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+    background-color:#f1eeec ;
 }
-#placeholder {
+#image {
     display: flex;
     width: 100%;
     height: 100%;
     border-radius: 8px;
 }
 .product{
-    block-size: auto;
-    margin: 25px;
+    block-size:auto;
+    margin: 35px;
     border-radius: 8px;
     text-align: center;
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    background-color: #f1eeec;
 }
 #shop{
     text-align: center;
@@ -70,17 +72,22 @@ header nav a {
 footer{
     background-color: #000000;
     color: #f1eeec;
-    height: 72px;
+    height: 110px;
     padding: 32px;
     align-items: center;
     justify-content: space-between;
 }
 #productbeschrijving{
     text-align: left;
+    line-height: 5px;
     
 }
 #productprijs{
     text-align: left;
-    line-height: 4px;
+    line-height: 3px;
     font-family: light;
 }
+.productlink:hover .productimg{
+    transform:scale(1.03);
+}
+
